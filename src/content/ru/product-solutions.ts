@@ -94,7 +94,7 @@ export const productSolutions: ProductSolutionsContent = {
         "Наши управляемые ИТ-услуги обеспечивают проактивную поддержку для обеспечения безопасности и бесперебойной работы ваших бизнес-систем",
     },
     {
-      serviceId: "it-sales-solutions-by-cybercraft",
+      serviceId: "it-sales-solutions",
       title: "Продажи ИТ и решения от RTS Solutions MMC",
       blurb:
         "Предоставление индивидуальных продаж и решений в сфере ИТ для достижения успеха в бизнесе с помощью передовых технологий.",

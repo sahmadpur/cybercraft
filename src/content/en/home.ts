@@ -164,7 +164,7 @@ export const home: HomeContent = {
           "Our Managed IT Services provide proactive support to keep your business systems secure and running without issues",
       },
       {
-        serviceId: "it-sales-solutions-by-cybercraft",
+        serviceId: "it-sales-solutions",
         title: "IT Sales & Solutions by RTS Solutions MMC",
         blurb:
           "Providing tailored IT sales and solutions to drive business success with cutting-edge technology.",

@@ -548,8 +548,8 @@ export const services: Record<string, ServiceContent> = {
       },
     ],
   },
-  "it-sales-solutions-by-cybercraft": {
-    id: "it-sales-solutions-by-cybercraft",
+  "it-sales-solutions": {
+    id: "it-sales-solutions",
     seo: {
       title: "RTS Solutions MMC tərəfindən İT Satış və Həllər – RTS Solutions MMC",
       description:

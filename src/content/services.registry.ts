@@ -10,6 +10,8 @@ export interface ServiceEntry {
   /** Stable id — also the EN slug and the asset filename under /assets/services/ */
   id: string;
   slug: Record<Locale, string>;
+  /** Former slugs, permanently redirected to the current ones (see src/proxy.ts) */
+  legacySlugs?: Record<Locale, string>;
 }
 
 export const SERVICES: ServiceEntry[] = [
@@ -54,8 +56,13 @@ export const SERVICES: ServiceEntry[] = [
     },
   },
   {
-    id: "it-sales-solutions-by-cybercraft",
+    id: "it-sales-solutions",
     slug: {
+      en: "it-sales-solutions",
+      az: "it-satis-və-həllər",
+      ru: "продажи-ит-и-решения",
+    },
+    legacySlugs: {
       en: "it-sales-solutions-by-cybercraft",
       az: "cybercraft-tərəfindən-it-satis-və-həllər",
       ru: "продажи-ит-и-решения-от-cybercraft",
@@ -143,3 +150,19 @@ export function serviceBySlug(locale: Locale, slug: string): ServiceEntry | unde
 export function serviceById(id: string): ServiceEntry | undefined {
   return SERVICES.find((s) => s.id === id);
 }
+
+/** Public path of a service page (en is unprefixed, az/ru are prefixed). */
+export function servicePath(locale: Locale, slug: string): string {
+  return locale === "en" ? `/${slug}` : `/${locale}/${slug}`;
+}
+
+/** Decoded legacy path → current path, for permanent redirects. */
+export const LEGACY_SERVICE_REDIRECTS: ReadonlyMap<string, string> = new Map(
+  SERVICES.flatMap((s) =>
+    s.legacySlugs
+      ? LOCALES.map(
+          (l) => [servicePath(l, s.legacySlugs![l]), servicePath(l, s.slug[l])] as const,
+        )
+      : [],
+  ),
+);

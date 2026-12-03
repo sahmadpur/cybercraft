@@ -165,7 +165,7 @@ export const home: HomeContent = {
           "İdarə olunan İT Xidmətlərimiz biznes sistemlərinizi təhlükəsiz saxlamaq və problemsiz işləmək üçün proaktiv dəstək təmin edir",
       },
       {
-        serviceId: "it-sales-solutions-by-cybercraft",
+        serviceId: "it-sales-solutions",
         title: "RTS Solutions MMC tərəfindən İT Satış və Həllər",
         blurb:
           "Qabaqcıl texnologiya ilə biznes uğurunu artırmaq üçün uyğunlaşdırılmış İT satışları və həllərin təmin edilməsi.",

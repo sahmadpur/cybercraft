@@ -69,7 +69,7 @@ export const ASSETS = {
   "service-cloud-solutions": { src: "/assets/services/cloud-solutions.webp", alt: "Cloud solutions", width: 1324, height: 744 },
   "service-collaboration-tools-unified-communications": { src: "/assets/services/collaboration-tools-unified-communications.webp", alt: "Collaboration tools and unified communications", width: 1324, height: 744 },
   "service-cyber-security-solutions": { src: "/assets/services/cyber-security-solutions.webp", alt: "Cyber security solutions", width: 1324, height: 744 },
-  "service-it-sales-solutions-by-cybercraft": { src: "/assets/services/it-sales-solutions-by-cybercraft.webp", alt: "IT sales and solutions", width: 1324, height: 744 },
+  "service-it-sales-solutions": { src: "/assets/services/it-sales-solutions.webp", alt: "IT sales and solutions", width: 1324, height: 744 },
   "service-it-support-help-desk-services": { src: "/assets/services/it-support-help-desk-services.webp", alt: "IT support and help desk services", width: 1324, height: 744 },
   "service-it-hardware-and-software": { src: "/assets/services/it-hardware-and-software.webp", alt: "IT hardware and software", width: 1324, height: 744 },
   "service-innovation-emerging-tech": { src: "/assets/services/innovation-emerging-tech.webp", alt: "Innovation and emerging tech", width: 1324, height: 744 },
