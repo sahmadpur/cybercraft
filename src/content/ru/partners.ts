@@ -2,7 +2,7 @@ import type { LogoPageContent } from "../types";
 
 export const partners: LogoPageContent = {
   seo: {
-    title: "Партнеры — Cybercraft",
+    title: "Партнеры — RTS Solutions MMC",
     description:
       "Мы гордимся нашим прочным сотрудничеством с ведущими местными компаниями в различных отраслях.",
   },

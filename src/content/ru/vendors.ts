@@ -2,7 +2,7 @@ import type { LogoPageContent } from "../types";
 
 export const vendors: LogoPageContent = {
   seo: {
-    title: "Поставщики — Cybercraft",
+    title: "Поставщики — RTS Solutions MMC",
     description:
       "Мы сотрудничаем с широким кругом местных и международных брендов, чтобы предоставлять ИТ-решения и услуги высочайшего качества.",
   },

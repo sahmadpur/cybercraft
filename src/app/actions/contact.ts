@@ -11,7 +11,7 @@ const RECIPIENT = common.contact.email;
 
 /** Must be on a Resend-verified domain; override via env if needed. */
 const FROM =
-  process.env.CONTACT_FROM_EMAIL ?? "Cybercraft Website <website@cybercraft.az>";
+  process.env.CONTACT_FROM_EMAIL ?? "RTS Solutions MMC Website <website@cybercraft.az>";
 
 export interface ContactFormState {
   status: "idle" | "success" | "error";

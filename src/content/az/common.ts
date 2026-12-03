@@ -18,11 +18,11 @@ export const common: CommonContent = {
     relatedServices: "Əlaqəli xidmətlər",
   },
   footer: {
-    copyright: "Copyright © {year} CYBERCRAFT | All rights reserved",
+    copyright: "Copyright © {year} RTS SOLUTIONS MMC | All rights reserved",
   },
   contact: {
     heading: "Gəlin paylaşaq",
-    body: "Biznesinizi qabaqcıl İThəllərlə dəyişdirməyə hazırsınız? Biznesinizin inkişafına necə kömək edə biləcəyimizi öyrənmək üçün bu gün Cybercraft ilə əlaqə saxlayın.",
+    body: "Biznesinizi qabaqcıl İThəllərlə dəyişdirməyə hazırsınız? Biznesinizin inkişafına necə kömək edə biləcəyimizi öyrənmək üçün bu gün RTS Solutions MMC ilə əlaqə saxlayın.",
     addressLabel: "Ünvan",
     address: "Bakı, Azərbaycan, Bayıl Plaza - 4-cü mərtəbə, Neftçi Q.Abbasov küç. 29",
     contactName: "Emin Zamanov",

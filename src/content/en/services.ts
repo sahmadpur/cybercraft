@@ -4,9 +4,9 @@ export const services: Record<string, ServiceContent> = {
   "software-development": {
     id: "software-development",
     seo: {
-      title: "Software Development & AI Solutions – Cybercraft",
+      title: "Software Development & AI Solutions – RTS Solutions MMC",
       description:
-        "Custom software, web and mobile applications, enterprise systems, and AI-powered products — engineered in-house by Cybercraft.",
+        "Custom software, web and mobile applications, enterprise systems, and AI-powered products — engineered in-house by RTS Solutions MMC.",
     },
     title: "Software Development",
     tagline:
@@ -41,7 +41,7 @@ export const services: Record<string, ServiceContent> = {
   "advanced-cybersecurity-services": {
     id: "advanced-cybersecurity-services",
     seo: {
-      title: "Advanced Cybersecurity Services – Cybercraft",
+      title: "Advanced Cybersecurity Services – RTS Solutions MMC",
       description:
         "Protect your business from evolving cyber threats with our cutting-edge cybersecurity solutions.",
     },
@@ -79,7 +79,7 @@ export const services: Record<string, ServiceContent> = {
   "cloud-solutions": {
     id: "cloud-solutions",
     seo: {
-      title: "Cloud Solutions – Cybercraft",
+      title: "Cloud Solutions – RTS Solutions MMC",
       description:
         "Empower your business with scalable, secure, and cost-effective cloud technologies.",
     },
@@ -117,7 +117,7 @@ export const services: Record<string, ServiceContent> = {
   "collaboration-tools-unified-communications": {
     id: "collaboration-tools-unified-communications",
     seo: {
-      title: "Collaboration Tools & Unified Communications – Cybercraft",
+      title: "Collaboration Tools & Unified Communications – RTS Solutions MMC",
       description:
         "Empower your team with seamless communication and collaboration, no matter where they are.",
     },
@@ -155,7 +155,7 @@ export const services: Record<string, ServiceContent> = {
   "cyber-security-solutions": {
     id: "cyber-security-solutions",
     seo: {
-      title: "Cyber Security Solutions – Cybercraft",
+      title: "Cyber Security Solutions – RTS Solutions MMC",
       description:
         "Protect your business from evolving digital threats with our comprehensive cybersecurity services.",
     },
@@ -192,15 +192,15 @@ export const services: Record<string, ServiceContent> = {
   "it-sales-solutions-by-cybercraft": {
     id: "it-sales-solutions-by-cybercraft",
     seo: {
-      title: "IT Sales & Solutions by Cybercraft – Cybercraft",
+      title: "IT Sales & Solutions by RTS Solutions MMC – RTS Solutions MMC",
       description:
         "Providing tailored IT sales and solutions to drive business success with cutting-edge technology.",
     },
-    title: "IT Sales & Solutions by Cybercraft",
+    title: "IT Sales & Solutions by RTS Solutions MMC",
     tagline:
       "Providing tailored IT sales and solutions to drive business success with cutting-edge technology.",
     intro: [
-      "At Cybercraft, we offer a comprehensive suite of IT sales and solutions designed to empower your organization with the latest technologies that meet your unique business needs. Whether you’re upgrading existing systems or implementing new infrastructure, we provide high-quality products, expert guidance, and end-to-end support to help you optimize performance, improve productivity, and achieve your goals.",
+      "At RTS Solutions MMC, we offer a comprehensive suite of IT sales and solutions designed to empower your organization with the latest technologies that meet your unique business needs. Whether you’re upgrading existing systems or implementing new infrastructure, we provide high-quality products, expert guidance, and end-to-end support to help you optimize performance, improve productivity, and achieve your goals.",
       "Our team works closely with you to understand your requirements, recommend the best solutions, and provide reliable, cost-effective products that enhance your IT environment.",
     ],
     sections: [
@@ -231,7 +231,7 @@ export const services: Record<string, ServiceContent> = {
   "it-support-help-desk-services": {
     id: "it-support-help-desk-services",
     seo: {
-      title: "IT Support & Help Desk Services – Cybercraft",
+      title: "IT Support & Help Desk Services – RTS Solutions MMC",
       description:
         "Reliable IT support to ensure your systems run smoothly and efficiently, with expert assistance whenever you need it.",
     },
@@ -270,13 +270,13 @@ export const services: Record<string, ServiceContent> = {
   "it-hardware-and-software": {
     id: "it-hardware-and-software",
     seo: {
-      title: "IT Hardware and Software Solutions for Your Business – Cybercraft",
+      title: "IT Hardware and Software Solutions for Your Business – RTS Solutions MMC",
       description:
-        "At Cybercraft, we deliver end-to-end IT hardware and software solutions to help your business stay secure, connected, and efficient.",
+        "At RTS Solutions MMC, we deliver end-to-end IT hardware and software solutions to help your business stay secure, connected, and efficient.",
     },
     title: "IT Hardware and Software",
     tagline:
-      "At Cybercraft, we deliver end-to-end IT hardware and software solutions to help your business stay secure, connected, and efficient.",
+      "At RTS Solutions MMC, we deliver end-to-end IT hardware and software solutions to help your business stay secure, connected, and efficient.",
     intro: [
       "We provide state-of-the-art collaboration tools and unified communications solutions that bring teams together, streamline workflows, and enhance productivity. Whether you are working in the office, remotely, or in a hybrid environment, our solutions ensure smooth, real-time communication and easy access to the tools your team needs to succeed.",
       "We partner with industry leaders such as Huawei, HPE, Dell, Lenovo, Cisco, Microsoft, and more to ensure the highest quality and performance.",
@@ -305,7 +305,7 @@ export const services: Record<string, ServiceContent> = {
         ],
       },
       {
-        heading: "Why Choose Cybercraft:",
+        heading: "Why Choose RTS Solutions MMC:",
         items: [
           "Customized IT solutions for any business size",
           "Full-cycle service: consulting, delivery, setup, and support",
@@ -318,7 +318,7 @@ export const services: Record<string, ServiceContent> = {
   "innovation-emerging-tech": {
     id: "innovation-emerging-tech",
     seo: {
-      title: "Innovation & Emerging Tech – Cybercraft",
+      title: "Innovation & Emerging Tech – RTS Solutions MMC",
       description:
         "Stay ahead of the curve with cutting-edge technology and innovative solutions that drive your business forward.",
     },
@@ -356,7 +356,7 @@ export const services: Record<string, ServiceContent> = {
   "it-equipment-smart-solutions": {
     id: "it-equipment-smart-solutions",
     seo: {
-      title: "IT Equipment & Smart Solutions – Cybercraft",
+      title: "IT Equipment & Smart Solutions – RTS Solutions MMC",
       description:
         "Empower your business with cutting-edge IT equipment and smart solutions designed for efficiency, scalability, and innovation.",
     },
@@ -394,7 +394,7 @@ export const services: Record<string, ServiceContent> = {
   "it-infrastructure-design-deployment": {
     id: "it-infrastructure-design-deployment",
     seo: {
-      title: "IT Infrastructure Design & Deployment – Cybercraft",
+      title: "IT Infrastructure Design & Deployment – RTS Solutions MMC",
       description:
         "Build a resilient, scalable, and secure IT foundation tailored to your business needs.",
     },
@@ -433,7 +433,7 @@ export const services: Record<string, ServiceContent> = {
   "managed-it-services": {
     id: "managed-it-services",
     seo: {
-      title: "Managed IT Services – Cybercraft",
+      title: "Managed IT Services – RTS Solutions MMC",
       description:
         "Our Managed IT Services provide proactive, end-to-end support to keep your business systems secure, efficient, and running smoothly.",
     },
@@ -475,7 +475,7 @@ export const services: Record<string, ServiceContent> = {
   "network-solutions-optimization": {
     id: "network-solutions-optimization",
     seo: {
-      title: "Network Solutions & Optimization – Cybercraft",
+      title: "Network Solutions & Optimization – RTS Solutions MMC",
       description:
         "Transform your network into a high-performing, scalable, and secure system that meets the demands of modern business.",
     },
@@ -513,7 +513,7 @@ export const services: Record<string, ServiceContent> = {
   "smart-cctv-solutions-for-modern-security": {
     id: "smart-cctv-solutions-for-modern-security",
     seo: {
-      title: "Smart CCTV Solutions for Modern Security – Cybercraft",
+      title: "Smart CCTV Solutions for Modern Security – RTS Solutions MMC",
       description:
         "Enhance your security with advanced, intelligent CCTV solutions that provide real-time monitoring and proactive protection.",
     },
@@ -551,7 +551,7 @@ export const services: Record<string, ServiceContent> = {
   "virtualization-server-consolidation": {
     id: "virtualization-server-consolidation",
     seo: {
-      title: "Virtualization & Server Consolidation – Cybercraft",
+      title: "Virtualization & Server Consolidation – RTS Solutions MMC",
       description:
         "Optimize your IT infrastructure with cutting-edge virtualization and server consolidation solutions.",
     },

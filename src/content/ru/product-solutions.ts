@@ -2,7 +2,7 @@ import type { ProductSolutionsContent } from "../types";
 
 export const productSolutions: ProductSolutionsContent = {
   seo: {
-    title: "Продукты и решения — Cybercraft",
+    title: "Продукты и решения — RTS Solutions MMC",
     description:
       "Мы предоставляем полностью интегрированные ИТ-решения, призванные стимулировать цифровой рост вашего бизнеса.",
   },
@@ -50,7 +50,7 @@ export const productSolutions: ProductSolutionsContent = {
       serviceId: "it-hardware-and-software",
       title: "Проектирование и развертывание ИТ-инфраструктуры",
       blurb:
-        "В Cybercraft мы поставляем комплексные ИТ-решения для аппаратного и программного обеспечения, которые помогут вашему бизнесу оставаться безопасным, подключенным и эффективным",
+        "В RTS Solutions MMC мы поставляем комплексные ИТ-решения для аппаратного и программного обеспечения, которые помогут вашему бизнесу оставаться безопасным, подключенным и эффективным",
     },
     {
       serviceId: "it-infrastructure-design-deployment",
@@ -95,7 +95,7 @@ export const productSolutions: ProductSolutionsContent = {
     },
     {
       serviceId: "it-sales-solutions-by-cybercraft",
-      title: "Продажи ИТ и решения от Cybercraft",
+      title: "Продажи ИТ и решения от RTS Solutions MMC",
       blurb:
         "Предоставление индивидуальных продаж и решений в сфере ИТ для достижения успеха в бизнесе с помощью передовых технологий.",
     },

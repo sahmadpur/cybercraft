@@ -4,9 +4,9 @@ export const services: Record<string, ServiceContent> = {
   "software-development": {
     id: "software-development",
     seo: {
-      title: "Proqram Təminatının Hazırlanması və Aİ Həlləri – Cybercraft",
+      title: "Proqram Təminatının Hazırlanması və Aİ Həlləri – RTS Solutions MMC",
       description:
-        "Fərdi proqram təminatı, veb və mobil tətbiqlər, korporativ sistemlər və süni intellektə əsaslanan məhsullar — Cybercraft komandası tərəfindən hazırlanır.",
+        "Fərdi proqram təminatı, veb və mobil tətbiqlər, korporativ sistemlər və süni intellektə əsaslanan məhsullar — RTS Solutions MMC komandası tərəfindən hazırlanır.",
     },
     title: "Proqram Təminatının Hazırlanması",
     tagline:
@@ -41,7 +41,7 @@ export const services: Record<string, ServiceContent> = {
   "network-solutions-optimization": {
     id: "network-solutions-optimization",
     seo: {
-      title: "Şəbəkə Həlləri və Optimallaşdırma – Cybercraft",
+      title: "Şəbəkə Həlləri və Optimallaşdırma – RTS Solutions MMC",
       description:
         "Şəbəkənizi müasir biznesin tələblərinə cavab verən yüksək performanslı, genişləndirilə bilən və təhlükəsiz sistemə çevirin.",
     },
@@ -79,7 +79,7 @@ export const services: Record<string, ServiceContent> = {
   "collaboration-tools-unified-communications": {
     id: "collaboration-tools-unified-communications",
     seo: {
-      title: "Əməkdaşlıq Alətləri və Vahid Rabitə – Cybercraft",
+      title: "Əməkdaşlıq Alətləri və Vahid Rabitə – RTS Solutions MMC",
       description:
         "Harada olmalarından asılı olmayaraq, komandanızı qüsursuz ünsiyyət və əməkdaşlıqla gücləndirin.",
     },
@@ -117,7 +117,7 @@ export const services: Record<string, ServiceContent> = {
   "cyber-security-solutions": {
     id: "cyber-security-solutions",
     seo: {
-      title: "Kiber Təhlükəsizlik Həlləri – Cybercraft",
+      title: "Kiber Təhlükəsizlik Həlləri – RTS Solutions MMC",
       description:
         "Hərtərəfli kibertəhlükəsizlik xidmətlərimizlə biznesinizi inkişaf edən rəqəmsal təhlükələrdən qoruyun.",
     },
@@ -154,7 +154,7 @@ export const services: Record<string, ServiceContent> = {
   "it-equipment-smart-solutions": {
     id: "it-equipment-smart-solutions",
     seo: {
-      title: "İT Avadanlıqları və Ağıllı Həllər – Cybercraft",
+      title: "İT Avadanlıqları və Ağıllı Həllər – RTS Solutions MMC",
       description:
         "Səmərəlilik, genişlənmə və innovasiya üçün nəzərdə tutulmuş qabaqcıl İT avadanlıqları və ağıllı həllər ilə biznesinizi gücləndirin.",
     },
@@ -192,7 +192,7 @@ export const services: Record<string, ServiceContent> = {
   "smart-cctv-solutions-for-modern-security": {
     id: "smart-cctv-solutions-for-modern-security",
     seo: {
-      title: "Müasir Təhlükəsizlik üçün Ağıllı CCTV Həlləri – Cybercraft",
+      title: "Müasir Təhlükəsizlik üçün Ağıllı CCTV Həlləri – RTS Solutions MMC",
       description:
         "Təhlükəsizliyinizi real vaxt rejimində monitorinq və proaktiv qoruma təmin edən qabaqcıl, ağıllı CCTV həlləri ilə gücləndirin.",
     },
@@ -230,13 +230,13 @@ export const services: Record<string, ServiceContent> = {
   "it-hardware-and-software": {
     id: "it-hardware-and-software",
     seo: {
-      title: "Biznesiniz üçün İT Aparat və Proqram Həlləri – Cybercraft",
+      title: "Biznesiniz üçün İT Aparat və Proqram Həlləri – RTS Solutions MMC",
       description:
-        "Cybercraft-da biz biznesinizin təhlükəsiz, əlaqəli və səmərəli qalmasına kömək etmək üçün hərtərəfli İT avadanlıq və proqram həllərini təqdim edirik.",
+        "RTS Solutions MMC-də biz biznesinizin təhlükəsiz, əlaqəli və səmərəli qalmasına kömək etmək üçün hərtərəfli İT avadanlıq və proqram həllərini təqdim edirik.",
     },
     title: "IT Aparat və Proqram təminatı",
     tagline:
-      "Cybercraft-da biz biznesinizin təhlükəsiz, əlaqəli və səmərəli qalmasına kömək etmək üçün hərtərəfli İT avadanlıq və proqram həllərini təqdim edirik.",
+      "RTS Solutions MMC-də biz biznesinizin təhlükəsiz, əlaqəli və səmərəli qalmasına kömək etmək üçün hərtərəfli İT avadanlıq və proqram həllərini təqdim edirik.",
     intro: [
       "Biz komandaları bir araya gətirən, iş axınlarını asanlaşdıran və məhsuldarlığı artıran ən müasir əməkdaşlıq alətləri və vahid kommunikasiya həlləri təqdim edirik. İstər ofisdə, istər uzaqdan, istərsə də hibrid mühitdə işləsəniz, həllərimiz rəvan, real vaxt ünsiyyətini və komandanızın uğur qazanması üçün lazım olan alətlərə asan çıxışı təmin edir.",
       "Biz ən yüksək keyfiyyət və performansı təmin etmək üçün Huawei, HPE, Dell, Lenovo, Cisco, Microsoft və sair kimi sənaye liderləri ilə əməkdaşlıq edirik.",
@@ -266,7 +266,7 @@ export const services: Record<string, ServiceContent> = {
         ],
       },
       {
-        heading: "Niyə Cybercraft-ı seçməlisiniz:",
+        heading: "Niyə RTS Solutions MMC-ni seçməlisiniz:",
         items: [
           "İstənilən biznes ölçüsü üçün fərdiləşdirilmiş İT həlləri",
           "Tam dövrəli xidmət: konsaltinq, çatdırılma, quraşdırma və dəstək",
@@ -279,7 +279,7 @@ export const services: Record<string, ServiceContent> = {
   "it-infrastructure-design-deployment": {
     id: "it-infrastructure-design-deployment",
     seo: {
-      title: "İT İnfrastrukturunun Dizaynı və Yerləşdirilməsi – Cybercraft",
+      title: "İT İnfrastrukturunun Dizaynı və Yerləşdirilməsi – RTS Solutions MMC",
       description:
         "Biznes ehtiyaclarınıza uyğunlaşdırılmış davamlı, genişlənə bilən və təhlükəsiz İT təməli qurun.",
     },
@@ -318,7 +318,7 @@ export const services: Record<string, ServiceContent> = {
   "it-support-help-desk-services": {
     id: "it-support-help-desk-services",
     seo: {
-      title: "İT Dəstək və Yardım Masası Xidmətləri – Cybercraft",
+      title: "İT Dəstək və Yardım Masası Xidmətləri – RTS Solutions MMC",
       description:
         "Ehtiyacınız olduqda ekspert yardımı ilə sistemlərinizin rəvan və səmərəli işləməsini təmin etmək üçün etibarlı İT dəstəyi.",
     },
@@ -357,7 +357,7 @@ export const services: Record<string, ServiceContent> = {
   "cloud-solutions": {
     id: "cloud-solutions",
     seo: {
-      title: "Bulud Həlləri – Cybercraft",
+      title: "Bulud Həlləri – RTS Solutions MMC",
       description:
         "Biznesinizi genişləndirilə bilən, təhlükəsiz və sərfəli bulud texnologiyaları ilə gücləndirin.",
     },
@@ -395,7 +395,7 @@ export const services: Record<string, ServiceContent> = {
   "innovation-emerging-tech": {
     id: "innovation-emerging-tech",
     seo: {
-      title: "İnnovasiya və inkişaf edən texnologiya – Cybercraft",
+      title: "İnnovasiya və inkişaf edən texnologiya – RTS Solutions MMC",
       description:
         "Biznesinizi irəli aparan qabaqcıl texnologiya və innovativ həllər ilə hər şeydən qabaqda qalın.",
     },
@@ -433,7 +433,7 @@ export const services: Record<string, ServiceContent> = {
   "advanced-cybersecurity-services": {
     id: "advanced-cybersecurity-services",
     seo: {
-      title: "Qabaqcıl Kibertəhlükəsizlik Xidmətləri – Cybercraft",
+      title: "Qabaqcıl Kibertəhlükəsizlik Xidmətləri – RTS Solutions MMC",
       description:
         "Bizim qabaqcıl kibertəhlükəsizlik həllərimizlə biznesinizi inkişaf edən kibertəhlükələrdən qoruyun.",
     },
@@ -471,7 +471,7 @@ export const services: Record<string, ServiceContent> = {
   "virtualization-server-consolidation": {
     id: "virtualization-server-consolidation",
     seo: {
-      title: "Virtuallaşdırma və Server Konsolidasiyası – Cybercraft",
+      title: "Virtuallaşdırma və Server Konsolidasiyası – RTS Solutions MMC",
       description:
         "Ən müasir virtuallaşdırma və server konsolidasiyası həlləri ilə İT infrastrukturunuzu optimallaşdırın.",
     },
@@ -509,7 +509,7 @@ export const services: Record<string, ServiceContent> = {
   "managed-it-services": {
     id: "managed-it-services",
     seo: {
-      title: "İdarə olunan İT xidmətləri – Cybercraft",
+      title: "İdarə olunan İT xidmətləri – RTS Solutions MMC",
       description:
         "İdarə olunan İT Xidmətlərimiz biznes sistemlərinizin təhlükəsiz, səmərəli və rəvan işləməsini təmin etmək üçün proaktiv, tam dəstək verir.",
     },
@@ -551,15 +551,15 @@ export const services: Record<string, ServiceContent> = {
   "it-sales-solutions-by-cybercraft": {
     id: "it-sales-solutions-by-cybercraft",
     seo: {
-      title: "Cybercraft tərəfindən İT Satış və Həllər – Cybercraft",
+      title: "RTS Solutions MMC tərəfindən İT Satış və Həllər – RTS Solutions MMC",
       description:
         "Ən qabaqcıl texnologiya ilə biznesin uğurunu təmin etmək üçün uyğunlaşdırılmış İT satışları və həllərin təmin edilməsi.",
     },
-    title: "Cybercraft tərəfindən İT Satış və Həllər",
+    title: "RTS Solutions MMC tərəfindən İT Satış və Həllər",
     tagline:
       "Ən qabaqcıl texnologiya ilə biznesin uğurunu təmin etmək üçün uyğunlaşdırılmış İT satışları və həllərin təmin edilməsi.",
     intro: [
-      "Cybercraft-da biz təşkilatınızı unikal biznes ehtiyaclarınıza cavab verən ən son texnologiyalarla gücləndirmək üçün nəzərdə tutulmuş hərtərəfli İT satışları və həllər dəstini təklif edirik. Mövcud sistemləri təkmilləşdirməyinizdən və ya yeni infrastrukturun tətbiqindən asılı olmayaraq, biz sizə performansı optimallaşdırmağa, məhsuldarlığı yaxşılaşdırmağa və hədəflərinizə çatmağa kömək etmək üçün yüksək keyfiyyətli məhsullar, ekspert təlimatları və tam dəstək təqdim edirik.",
+      "RTS Solutions MMC-də biz təşkilatınızı unikal biznes ehtiyaclarınıza cavab verən ən son texnologiyalarla gücləndirmək üçün nəzərdə tutulmuş hərtərəfli İT satışları və həllər dəstini təklif edirik. Mövcud sistemləri təkmilləşdirməyinizdən və ya yeni infrastrukturun tətbiqindən asılı olmayaraq, biz sizə performansı optimallaşdırmağa, məhsuldarlığı yaxşılaşdırmağa və hədəflərinizə çatmağa kömək etmək üçün yüksək keyfiyyətli məhsullar, ekspert təlimatları və tam dəstək təqdim edirik.",
       "Bizim komandamız tələblərinizi başa düşmək, ən yaxşı həlləri tövsiyə etmək və İT mühitinizi yaxşılaşdıran etibarlı, sərfəli məhsullar təqdim etmək üçün sizinlə sıx əməkdaşlıq edir.",
     ],
     sections: [

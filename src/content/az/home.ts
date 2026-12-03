@@ -2,7 +2,7 @@ import type { HomeContent } from "../types";
 
 export const home: HomeContent = {
   seo: {
-    title: "Cybercraft – IT Solutions",
+    title: "RTS Solutions MMC – IT Solutions",
     description:
       "Biz Azərbaycanda texnologiyanın bütün sahələrində hərtərəfli rəqəmsal həllər təqdim edən müasir İT şirkətiyik.",
   },
@@ -120,7 +120,7 @@ export const home: HomeContent = {
         serviceId: "it-hardware-and-software",
         title: "İT Təchizat və Proqram təminatı",
         blurb:
-          "Cybercraft-da biz biznesinizin təhlükəsiz, əlaqəli və səmərəli qalmasına kömək etmək üçün hərtərəfli İT avadanlıq və proqram təminatı həlləri təqdim edirik",
+          "RTS Solutions MMC-də biz biznesinizin təhlükəsiz, əlaqəli və səmərəli qalmasına kömək etmək üçün hərtərəfli İT avadanlıq və proqram təminatı həlləri təqdim edirik",
       },
       {
         serviceId: "it-infrastructure-design-deployment",
@@ -166,14 +166,14 @@ export const home: HomeContent = {
       },
       {
         serviceId: "it-sales-solutions-by-cybercraft",
-        title: "Cybercraft tərəfindən İT Satış və Həllər",
+        title: "RTS Solutions MMC tərəfindən İT Satış və Həllər",
         blurb:
           "Qabaqcıl texnologiya ilə biznes uğurunu artırmaq üçün uyğunlaşdırılmış İT satışları və həllərin təmin edilməsi.",
       },
     ],
   },
   engineering: {
-    heading: "Cybercraft tərəfindən Mühəndislik Dəstəyi",
+    heading: "RTS Solutions MMC tərəfindən Mühəndislik Dəstəyi",
     intro:
       "Mütəxəssis mühəndislərimiz təqdim etdiyimiz hər bir İT həllinin əsasını təşkil edir",
     offerHeading: "Biz təklif edirik:",

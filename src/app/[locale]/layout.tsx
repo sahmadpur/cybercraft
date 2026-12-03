@@ -38,7 +38,7 @@ export async function generateMetadata({
     metadataBase: new URL(SITE_URL),
     title: home.seo.title,
     openGraph: {
-      siteName: "Cybercraft",
+      siteName: "RTS Solutions MMC",
       locale,
       type: "website",
       images: [{ url: "/assets/brand/cybercraft-logo.webp" }],

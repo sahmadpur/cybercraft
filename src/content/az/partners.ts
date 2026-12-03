@@ -2,7 +2,7 @@ import type { LogoPageContent } from "../types";
 
 export const partners: LogoPageContent = {
   seo: {
-    title: "Tərəfdaşlar – Cybercraft",
+    title: "Tərəfdaşlar – RTS Solutions MMC",
   },
   heading: "Tərəfdaşlar",
   intro:

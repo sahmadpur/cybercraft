@@ -18,11 +18,11 @@ export const common: CommonContent = {
     relatedServices: "Related services",
   },
   footer: {
-    copyright: "Copyright © {year} CYBERCRAFT | All rights reserved",
+    copyright: "Copyright © {year} RTS SOLUTIONS MMC | All rights reserved",
   },
   contact: {
     heading: "Let's get shared",
-    body: "Ready to transform your business with cutting-edge IT solutions? Contact Cybercraft today to explore how we can help your business thrive.",
+    body: "Ready to transform your business with cutting-edge IT solutions? Contact RTS Solutions MMC today to explore how we can help your business thrive.",
     addressLabel: "Address",
     address:
       "Baku, Azerbaijan, Bayil Plaza - 4 Floor, Neftchi Gurban Abbasov 29 street",

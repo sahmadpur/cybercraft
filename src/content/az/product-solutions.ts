@@ -2,7 +2,7 @@ import type { ProductSolutionsContent } from "../types";
 
 export const productSolutions: ProductSolutionsContent = {
   seo: {
-    title: "Məhsul və həllər – Cybercraft",
+    title: "Məhsul və həllər – RTS Solutions MMC",
   },
   heading: "Kompleks İT həllər",
   intro:
@@ -88,7 +88,7 @@ export const productSolutions: ProductSolutionsContent = {
     },
     {
       serviceId: "it-sales-solutions-by-cybercraft",
-      title: "Cybercraft tərəfindən İT Satış və Həllər",
+      title: "RTS Solutions MMC tərəfindən İT Satış və Həllər",
       blurb:
         "Qabaqcıl texnologiya ilə biznes uğurunu təmin etmək üçün uyğunlaşdırılmış İT satışları və həllərin təmin edilməsi.",
     },
