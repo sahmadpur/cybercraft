@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="RTS Solutions">
-  <g transform="translate(0 0)">
-    <rect width="48" height="48" rx="12" fill="#000544"/>
-    <path d="M13 15.5H27M13 24H35M13 32.5H22" stroke="#fff" stroke-width="4.5" stroke-linecap="round" fill="none"/>
-    <circle cx="33" cy="32.5" r="4" fill="#0ddb96"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="RTS Solutions"><rect width="48" height="48" rx="11" fill="#000544"/><path d="M16.08 36.37L10.22 36.37L10.22 11.63L20.35 11.63Q23.14 11.63 25.16 12.64Q27.19 13.64 28.27 15.48Q29.36 17.33 29.36 19.85L29.36 19.85Q29.36 22.39 28.25 24.19Q27.14 25.99 25.08 26.92Q23.02 27.85 20.18 27.85L20.18 27.85L13.72 27.85L13.72 23.22L19.12 23.22Q20.50 23.22 21.42 22.85Q22.34 22.49 22.81 21.74Q23.29 21.00 23.29 19.85L23.29 19.85Q23.29 18.69 22.81 17.92Q22.34 17.16 21.41 16.77Q20.48 16.38 19.10 16.38L19.10 16.38L16.08 16.38L16.08 36.37ZM30.22 36.37L23.80 36.37L17.77 25.06L24.05 25.06L30.22 36.37Z" fill="#fff"/><circle cx="35.11" cy="32.77" r="3.6" fill="#0ddb96"/></svg>

@@ -1,6 +1,6 @@
 /**
  * Language-agnostic asset metadata, served locally from public/assets/.
- * Brand logos are hand-drawn SVGs (public/assets/brand/rts-*.svg);
+ * Brand logos are SVGs built from Inter (OFL) glyph outlines (public/assets/brand/rts-*.svg);
  * Page/service imagery is curated stock
  * (Unsplash license — free for commercial use, no attribution required).
  */
@@ -13,8 +13,8 @@ export interface AssetMeta {
 
 export const ASSETS = {
   // Brand
-  "logo-main": { src: "/assets/brand/rts-logo.svg", alt: "RTS Solutions MMC — IT Solution Company", width: 130, height: 48 },
-  "logo-footer": { src: "/assets/brand/rts-logo.svg", alt: "RTS Solutions MMC — IT Solution Company", width: 130, height: 48 },
+  "logo-main": { src: "/assets/brand/rts-logo.svg", alt: "RTS Solutions MMC — IT Solution Company", width: 243, height: 48 },
+  "logo-footer": { src: "/assets/brand/rts-logo.svg", alt: "RTS Solutions MMC — IT Solution Company", width: 243, height: 48 },
   "logo-mini": { src: "/assets/brand/rts-mark.svg", alt: "RTS Solutions MMC", width: 48, height: 48 },
 
   // Vendors (order matches the live /vendors/ page)
