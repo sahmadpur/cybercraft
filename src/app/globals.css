@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 @theme {
-  /* Brand — sampled from the Cybercraft logo + live-site theme CSS */
-  --color-brand: #0ddb96; /* Cybercraft spring green accent */
+  /* Brand — RTS Solutions logo palette */
+  --color-brand: #0ddb96; /* brand spring green accent */
   --color-brand-dark: #0bb87e; /* hover/active green */
   --color-brand-soft: #e2fbf1; /* tinted surface for badges/eyebrows */
-  --color-navy: #000544; /* Cybercraft wordmark navy */
+  --color-navy: #000544; /* brand wordmark navy */
 
   /* Editorial neutrals — light surfaces */
   --color-ink: #181818; /* primary text */

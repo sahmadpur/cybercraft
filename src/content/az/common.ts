@@ -27,7 +27,7 @@ export const common: CommonContent = {
     address: "Bakı, Azərbaycan, Bayıl Plaza - 4-cü mərtəbə, Neftçi Q.Abbasov küç. 29",
     contactName: "Emin Zamanov",
     contactRole: "Kommersiya direktoru",
-    email: "emin.zamanov@cybercraft.az",
+    email: "emin.zamanov@rts-solutions.org",
     phone: "+994101018182",
     mapEmbedUrl:
       "https://maps.google.com/maps?q=Bayil%20Plaza&t=m&z=15&output=embed&iwloc=near",

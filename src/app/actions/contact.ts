@@ -11,7 +11,7 @@ const RECIPIENT = common.contact.email;
 
 /** Must be on a Resend-verified domain; override via env if needed. */
 const FROM =
-  process.env.CONTACT_FROM_EMAIL ?? "RTS Solutions MMC Website <website@cybercraft.az>";
+  process.env.CONTACT_FROM_EMAIL ?? "RTS Solutions MMC Website <website@rts-solutions.org>";
 
 export interface ContactFormState {
   status: "idle" | "success" | "error";
@@ -48,7 +48,7 @@ export async function sendContactMessage(
       replyTo: email,
       subject: `Website contact request — ${firstName} ${lastName}`,
       html: [
-        "<h2>New contact request from cybercraft.az</h2>",
+        "<h2>New contact request from rts-solutions.org</h2>",
         `<p><strong>Name:</strong> ${escapeHtml(firstName)} ${escapeHtml(lastName)}</p>`,
         `<p><strong>Email:</strong> ${escapeHtml(email)}</p>`,
         `<p><strong>Telephone:</strong> ${escapeHtml(telephone) || "—"}</p>`,

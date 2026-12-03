@@ -21,7 +21,7 @@ export function SiteFooter({ common }: { common: CommonContent }) {
               alt={logo.alt}
               width={logo.width}
               height={logo.height}
-              className="h-23 w-auto"
+              className="h-12 w-auto"
             />
           </Link>
         </div>
@@ -67,7 +67,7 @@ export function SiteFooter({ common }: { common: CommonContent }) {
           <p>{copyright}</p>
           <p className="inline-flex items-center gap-2">
             <span aria-hidden className="size-1.5 rounded-full bg-brand" />
-            cybercraft.az
+            rts-solutions.org
           </p>
         </Container>
       </div>

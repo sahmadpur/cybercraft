@@ -1,7 +1,7 @@
 /**
  * Language-agnostic asset metadata, served locally from public/assets/.
- * Logos were downloaded from Cybercraft's public media
- * (scripts/download-assets.ts); page/service imagery is curated stock
+ * Brand logos are hand-drawn SVGs (public/assets/brand/rts-*.svg);
+ * Page/service imagery is curated stock
  * (Unsplash license — free for commercial use, no attribution required).
  */
 export interface AssetMeta {
@@ -13,9 +13,9 @@ export interface AssetMeta {
 
 export const ASSETS = {
   // Brand
-  "logo-main": { src: "/assets/brand/cybercraft-logo.webp", alt: "RTS Solutions MMC — IT Solution Company", width: 1500, height: 400 },
-  "logo-footer": { src: "/assets/brand/cybercraft-logo-footer.webp", alt: "RTS Solutions MMC — IT Solution Company", width: 823, height: 445 },
-  "logo-mini": { src: "/assets/brand/cybercraft-mini.webp", alt: "RTS Solutions MMC", width: 400, height: 400 },
+  "logo-main": { src: "/assets/brand/rts-logo.svg", alt: "RTS Solutions MMC — IT Solution Company", width: 130, height: 48 },
+  "logo-footer": { src: "/assets/brand/rts-logo.svg", alt: "RTS Solutions MMC — IT Solution Company", width: 130, height: 48 },
+  "logo-mini": { src: "/assets/brand/rts-mark.svg", alt: "RTS Solutions MMC", width: 48, height: 48 },
 
   // Vendors (order matches the live /vendors/ page)
   "vendor-huawei": { src: "/assets/vendors/huawei.webp", alt: "Huawei", width: 252, height: 251 },

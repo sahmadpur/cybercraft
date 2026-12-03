@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="RTS Solutions">
+  <g transform="translate(0 0)">
+    <rect width="48" height="48" rx="12" fill="#000544"/>
+    <path d="M13 15.5H27M13 24H35M13 32.5H22" stroke="#fff" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+    <circle cx="33" cy="32.5" r="4" fill="#0ddb96"/>
+  </g>
+</svg>

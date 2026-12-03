@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getPathname } from "@/i18n/navigation";
 import { LOCALES, type Locale } from "@/content/services.registry";
 
-export const SITE_URL = "https://cybercraft.az";
+export const SITE_URL = "https://rts-solutions.org";
 
 type Href = Parameters<typeof getPathname>[0]["href"];
 

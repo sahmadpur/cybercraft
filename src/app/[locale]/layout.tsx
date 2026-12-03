@@ -41,7 +41,7 @@ export async function generateMetadata({
       siteName: "RTS Solutions MMC",
       locale,
       type: "website",
-      images: [{ url: "/assets/brand/cybercraft-logo.webp" }],
+      images: [{ url: "/assets/brand/rts-og.png", width: 1200, height: 630, alt: "RTS Solutions MMC" }],
     },
   };
 }
