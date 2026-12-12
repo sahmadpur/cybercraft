@@ -24,15 +24,11 @@ export const common: CommonContent = {
     heading: "Let's get shared",
     body: "Ready to transform your business with cutting-edge IT solutions? Contact RTS Solutions MMC today to explore how we can help your business thrive.",
     addressLabel: "Address",
-    address:
-      "Baku, Azerbaijan, Bayil Plaza - 4 Floor, Neftchi Gurban Abbasov 29 street",
-    contactName: "Emin Zamanov",
-    contactRole: "Commercial Director",
-    email: "emin.zamanov@rts-solutions.org",
-    phone: "+994101018182",
+    address: "Baku, Azerbaijan, Caspian Plaza - 8th Floor",
+    email: "office@rts-solutions.org",
     mapEmbedUrl:
-      "https://maps.google.com/maps?q=Bayil%20Plaza&t=m&z=15&output=embed&iwloc=near",
-    mapExternalUrl: "https://www.google.com/maps?q=Bayil+Plaza",
+      "https://maps.google.com/maps?q=Caspian%20Plaza%2C%20Baku&t=m&z=15&output=embed&iwloc=near",
+    mapExternalUrl: "https://www.google.com/maps?q=Caspian+Plaza+Baku",
     mapLinkLabel: "Open in Google Maps",
   },
   form: {

@@ -43,21 +43,11 @@ export function SiteFooter({ common }: { common: CommonContent }) {
 
         <address className="flex max-w-xs flex-col gap-2.5 text-sm not-italic text-ink-soft">
           <span>{common.contact.address}</span>
-          <span>
-            <span className="font-medium text-navy">{common.contact.contactName}</span>
-            <span className="text-ink-muted"> — {common.contact.contactRole}</span>
-          </span>
           <a
             href={`mailto:${common.contact.email}`}
             className="w-fit font-medium text-navy underline decoration-brand decoration-2 underline-offset-4 transition-colors hover:text-brand-dark"
           >
             {common.contact.email}
-          </a>
-          <a
-            href={`tel:${common.contact.phone}`}
-            className="w-fit transition-colors hover:text-navy"
-          >
-            {common.contact.phone}
           </a>
         </address>
       </Container>

@@ -38,11 +38,6 @@ export function ContactCta({ common, withMap = false }: ContactCtaProps) {
                 {c.email}
               </a>
             </li>
-            <li className="py-4">
-              <a href={`tel:${c.phone}`} className="text-sm text-ink-soft hover:text-navy">
-                {c.phone}
-              </a>
-            </li>
           </ul>
 
           {withMap && (

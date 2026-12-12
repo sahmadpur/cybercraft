@@ -24,14 +24,11 @@ export const common: CommonContent = {
     heading: "Gəlin paylaşaq",
     body: "Biznesinizi qabaqcıl İThəllərlə dəyişdirməyə hazırsınız? Biznesinizin inkişafına necə kömək edə biləcəyimizi öyrənmək üçün bu gün RTS Solutions MMC ilə əlaqə saxlayın.",
     addressLabel: "Ünvan",
-    address: "Bakı, Azərbaycan, Bayıl Plaza - 4-cü mərtəbə, Neftçi Q.Abbasov küç. 29",
-    contactName: "Emin Zamanov",
-    contactRole: "Kommersiya direktoru",
-    email: "emin.zamanov@rts-solutions.org",
-    phone: "+994101018182",
+    address: "Bakı, Azərbaycan, Caspian Plaza - 8-ci mərtəbə",
+    email: "office@rts-solutions.org",
     mapEmbedUrl:
-      "https://maps.google.com/maps?q=Bayil%20Plaza&t=m&z=15&output=embed&iwloc=near",
-    mapExternalUrl: "https://www.google.com/maps?q=Bayil+Plaza",
+      "https://maps.google.com/maps?q=Caspian%20Plaza%2C%20Baku&t=m&z=15&output=embed&iwloc=near",
+    mapExternalUrl: "https://www.google.com/maps?q=Caspian+Plaza+Baku",
     mapLinkLabel: "Google Maps-də aç",
   },
   form: {

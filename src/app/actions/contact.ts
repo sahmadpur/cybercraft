@@ -5,7 +5,7 @@ import { common } from "@/content/en/common";
 
 /**
  * Submissions go to the address shown on the Contact Us page so display and
- * delivery never drift apart (currently the commercial director).
+ * delivery never drift apart (currently office@rts-solutions.org).
  */
 const RECIPIENT = common.contact.email;
 
