@@ -71,7 +71,6 @@ export const home: HomeContent = {
       "partner-techpro-dc-wide",
       "partner-softprom",
       "partner-mont-azerbaijan",
-      "partner-gulfstream",
       "partner-bakotech",
     ],
   },

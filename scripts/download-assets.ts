@@ -47,7 +47,6 @@ const ASSETS: Record<string, string> = {
   "vendors/checkpro.webp": `${U}/2025/05/checkpro-1.webp`,
 
   // Partners (order matches /partners/ page; mont appears on home strip)
-  "partners/gulfstream.webp": `${U}/2025/05/gulfstream-1-200x200.webp`,
   "partners/softprom.webp": `${U}/2025/05/softprom-1-200x200.webp`,
   "partners/muk.webp": `${U}/2025/10/sota-online-holding-ltd-2281x727300wnetapp_tcm19-33286.webp`,
   "partners/techpro-dc.webp": `${U}/2025/05/techpro-dc-1-200x200.webp`,

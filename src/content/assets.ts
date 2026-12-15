@@ -44,7 +44,6 @@ export const ASSETS = {
   "vendor-checkpro": { src: "/assets/vendors/checkpro.webp", alt: "CheckPro", width: 395, height: 130 },
 
   // Partners (order matches the live /partners/ page)
-  "partner-gulfstream": { src: "/assets/partners/gulfstream.webp", alt: "Gulfstream Distribution", width: 346, height: 254 },
   "partner-softprom": { src: "/assets/partners/softprom.webp", alt: "Softprom", width: 398, height: 98 },
   "partner-muk": { src: "/assets/partners/muk.webp", alt: "MUK", width: 337, height: 137 },
   "partner-techpro-dc": { src: "/assets/partners/techpro-dc.webp", alt: "Techpro DC", width: 417, height: 120 },
